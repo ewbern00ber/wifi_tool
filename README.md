@@ -230,12 +230,6 @@ Ideas for improvement? Open an issue or submit a pull request!
 
 ---
 
-## 📜 License
-
-Educational use only. See project repository for full license details.
-
----
-
 **Built with ❤️ for the Tufty Badge community**
 
 *Remember: With great power comes great responsibility. Use this tool ethically and legally.*
